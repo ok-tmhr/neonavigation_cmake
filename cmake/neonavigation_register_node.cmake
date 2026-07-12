@@ -1,6 +1,7 @@
 
 macro(neonavigation_register_node target)
 
+  find_package(rclcpp_components REQUIRED)
   cmake_parse_arguments(ARG "" "PLUGIN;EXECUTABLE" "LIBRARIES" ${ARGN})
 
   set(_libs rclcpp::rclcpp rclcpp_components::component ${ARG_LIBRARIES})

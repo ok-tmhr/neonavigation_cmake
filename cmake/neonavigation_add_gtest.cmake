@@ -1,0 +1,5 @@
+macro(neonavigation_add_gtest target)
+    cmake_parse_arguments(ARG "" "" "LIBRARIES" ${ARGN})
+    ament_add_gtest(${target} ${ARG_UNPARSED_ARGUMENTS})
+    neonavigation_target_link_libraries(${target} ${ARG_LIBRARIES})
+endmacro()
